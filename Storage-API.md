@@ -1,4 +1,4 @@
-# New Alchemy Homework Assignment
+# Description
 
 This is an API specification for a simple HTTP-based multi-user file storage
 server. Your assignment is to write a server that implements this API using a
@@ -6,7 +6,7 @@ language of your choice.
 
 There are five API endpoints to implement:
 
-## POST /register
+## `POST /register`
 
 This endpoint is used to register as a new user. Usernames must be at least 3
 characters and no more than 20, and may only contain alphanumeric characters.
@@ -37,7 +37,7 @@ Content-Type: application/json
 }
 ```
 
-## POST /login
+## `POST /login`
 
 This endpoint is used to log in as an existing user. On success, it returns a
 session token. The session token should be included in future requests to
@@ -73,7 +73,7 @@ Content-Type: application/json
 }
 ```
 
-## PUT /files/<filename>
+## `PUT /files/<filename>`
 
 This endpoint is used to upload a file to the logged-in user's personal
 storage.
@@ -93,7 +93,7 @@ Status: 201 Created
 Location: /files/<filename>
 ```
 
-## GET /files/<filename>
+## `GET /files/<filename>`
 
 This endpoint is used to get a file from the logged-in user's personal storage.
 
@@ -121,7 +121,7 @@ Status: 403 Forbidden
 Status: 404 Not Found
 ```
 
-## DELETE /files/<filename>
+## `DELETE /files/<filename>`
 
 This endpoint is used to delete a file from the user's personal storage.
 
@@ -145,7 +145,7 @@ Status: 403 Forbidden
 Status: 404 Not Found
 ```
 
-## GET /files
+## `GET /files`
 
 This endpoint is used to list files in this user's personal storage.
 
@@ -167,3 +167,7 @@ Content-Type: application/json
 ```
 Status: 403 Forbidden
 ```
+
+# Submission
+
+To submit the assignment, put the code in a repository under your GitHub account and send a link to the repository to your recruiter contact at New Alchemy.
