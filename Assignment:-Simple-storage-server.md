@@ -33,7 +33,7 @@ Status: 400 Bad Request
 Content-Type: application/json
 
 {
-  error: "explanation of failure"
+  "error": "explanation of failure"
 }
 ```
 
@@ -69,7 +69,7 @@ Status: 403 Forbidden
 Content-Type: application/json
 
 {
-  error: "explanation of failure"
+  "error": "explanation of failure"
 }
 ```
 
