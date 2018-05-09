@@ -1,7 +1,7 @@
 # Description
 
 This is an API specification for a simple HTTP-based multi-user file storage
-server. Your assignment is to write a server that implements this API using a
+server. Your assignment is to write a simple server that implements this API using a
 language of your choice.
 
 There are five API endpoints to implement:
@@ -168,6 +168,11 @@ Content-Type: application/json
 Status: 403 Forbidden
 ```
 
+# Project Skeleton
+If you choose, you can use the project [skeleton](https://github.com/newalchemylimited/homework/blob/master/skeleton.py) to either implement your server or as a base for your code in whatever language you choose.  You can use the DataStorage class (or equivalent in whatever language you choose) as is (unless there are bugs in that code, then you must fix those), as an in-memory data store.
+
 # Submission
 
 To submit the assignment, put the code in a repository under your GitHub account and send a link to the repository to your recruiter contact at New Alchemy.
+
+Please include a README that documents how to compile/run your code.  If your code relies on 3rd party libraries include in the README instructions on how to install them, e.g. if using python with pip you should include a requirements.txt and documentation in the README saying to `pip install -r requirements.txt`  
